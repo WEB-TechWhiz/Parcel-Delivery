@@ -1,0 +1,30 @@
+{
+  "name": "@parcel/shared",
+  "version": "1.0.0",
+  "description": "Shared libraries for Parcel Delivery Platform",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/**/*.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.10.0",
+    "dotenv": "^16.0.3",
+    "pg": "^8.10.0",
+    "redis": "^4.6.0",
+    "amqplib": "^0.10.3",
+    "@aws-sdk/client-s3": "^3.400.0",
+    "@aws-sdk/s3-request-presigner": "^3.400.0"
+  },
+  "devDependencies": {
+    "jest": "^29.5.0",
+    "eslint": "^8.40.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
